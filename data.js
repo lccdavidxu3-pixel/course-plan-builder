@@ -314,7 +314,7 @@ const COURSES = [
 /* ---------------- 職涯方向（背面：職缺薪資／接案行情） ---------------- */
 const TRACKS = {
   agent:   {name:'AI Agent 應用開發', jobs:[['AI 溝通師／提示詞工程師','50K–80K'],['AI 專案經理','55K–70K'],['AI 應用工程師','58K–125K'],['AI 代理開發工程師','60K–110K'],['AI 解決方案顧問','65K–95K']]},
-  skill:   {name:'AI 熟練師（AI 職場應用）', jobs:[['多媒體應用工程師','38K–45K'],['數據應用工程師','45K–60K'],['語音訊號處理工程師','45K–60K'],['AI 模型訓練工程師','50K–70K'],['AI 影像工程師','50K–80K']]},
+  skill:   {name:'AI 指揮家（AI 職場應用）', jobs:[['多媒體應用工程師','38K–45K'],['數據應用工程師','45K–60K'],['語音訊號處理工程師','45K–60K'],['AI 模型訓練工程師','50K–70K'],['AI 影像工程師','50K–80K']]},
   ai:      {name:'AI 人工智慧／Python', jobs:[['資料分析工程師','35K–60K'],['Python 開發工程師','40K–65K'],['AI 軟體工程師','45K–80K'],['機器學習工程師','50K–80K'],['電腦視覺工程師','50K–85K']]},
   java:    {name:'Java 軟體工程', jobs:[['Java 程式設計師','40K–60K'],['Java 軟體工程師','42K–65K'],['Java Web 工程師','40K–68K'],['Java 後端工程師','48K–73K'],['Android APP 工程師','42K–82K']],
             gigs:[['網站架設','10K–100K+'],['API 串接整合','10K–100K+'],['程式外包','30K–100K+'],['後台系統開發','30K–350K+'],['APP 開發','200K–1,000K+']]},
@@ -339,7 +339,7 @@ const TRACKS = {
 const AI3 = ['genai','aicore','aioffice'];
 const PRESETS = [
   {id:'agent',    name:'AI Agent 應用開發工程師', ids:[...AI3,'pydata','pycrawl','notion','nego','vibe','agent','finetune','solpm']},
-  {id:'skill',    name:'AI 熟練師',               ids:[...AI3,'aiad','aibrand','visual','shortv','p_eff','p_mkt','p_job','p_media','p_game','p_vibe','p_life','p_all','en']},
+  {id:'skill',    name:'AI 指揮家',               ids:[...AI3,'aiad','aibrand','visual','shortv','p_eff','p_mkt','p_job','p_media','p_game','p_vibe','p_life','p_all','en']},
   {id:'ai',       name:'AI 人工智慧工程師',       ids:[...AI3,'pydata','pycrawl','pycv','pydl','django','vibe','soldesign']},
   {id:'sec',      name:'資訊安全工程師',          ids:[...AI3,'secbase','ipas_sec','ccna','secplus','cysa','iso27001','cissp']},
   {id:'cloud',    name:'雲端系統工程師',          ids:['prepro','pydata','linux','rhce','ocp1','ocpdev','ocp2','ocpai','ocpvirt','rh358','rh342']},
